@@ -1,11 +1,3 @@
-|Student|Class|
-| :-:|:-:|         
- |Rohit|11th|
- |Gurnoor|6th|
-
-![Screenshot 2023-04-21 at 11 26 47 AM](https://github.com/shikha15d/techwrit/assets/134193070/8f7d9e99-279e-41c6-82a5-3daa70580b11)
-
-
 # What Are Links in SEO?
 
 Understanding Search Engine Optimisation (SEO) is crucial to get more visibility to your website on a
@@ -93,7 +85,3 @@ different [SEO Packages](https://www.sixpl.com/pricing/seo-packages) to choose f
 Whether you choose to do the SEO of your website or hire someone to do that, never lose sight of
 providing the user with relevant and original content. When you create links, the primary aims
 should be to help the user get what they are looking for and to give them greater ease of navigation.
-
-
-
- 
