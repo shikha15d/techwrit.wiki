@@ -3,7 +3,7 @@
  |Rohit|11th|
  |Gurnoor|6th|
 
-![Uploading Screenshot 2023-04-21 at 11.26.47 AM.png…]()
+![Screenshot 2023-04-21 at 11 26 47 AM](https://github.com/shikha15d/techwrit/assets/134193070/8f7d9e99-279e-41c6-82a5-3daa70580b11)
 
 
 # What Are Links in SEO?
