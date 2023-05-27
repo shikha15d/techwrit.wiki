@@ -1,3 +1,12 @@
+|Table of Content|
+|:-----|
+|What Are Links in SEO?|
+|Internal Link|
+|Inbound Link (or Backlink)|
+|Outbound Link|
+|Anchor Text|
+|Creating Anchor Text|
+
 # What Are Links in SEO?
 
 Understanding Search Engine Optimisation (SEO) is crucial to get more visibility to your website on a
