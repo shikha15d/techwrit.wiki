@@ -9,6 +9,10 @@
 
 # What Are Links in SEO?
 
+
+![SEO Links](https://github.com/shikha15d/techwrit/assets/134193070/63d0ddfb-d5ab-4573-97df-824e38f5e4fc)
+
+
 Understanding Search Engine Optimisation (SEO) is crucial to get more visibility to your website on a
 search engine. Visibility relates to the rank of your website on a search engine result page.
 
