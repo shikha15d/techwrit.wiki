@@ -98,3 +98,5 @@ different [SEO Packages](https://www.sixpl.com/pricing/seo-packages) to choose f
 Whether you choose to do the SEO of your website or hire someone to do that, never lose sight of
 providing the user with relevant and original content. When you create links, the primary aims
 should be to help the user get what they are looking for and to give them greater ease of navigation.
+
+Don&#39;t use the same anchor text repeatedly.
