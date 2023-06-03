@@ -99,4 +99,5 @@ Whether you choose to do the SEO of your website or hire someone to do that, nev
 providing the user with relevant and original content. When you create links, the primary aims
 should be to help the user get what they are looking for and to give them greater ease of navigation.
 
-I don’t thing
+Can’t see her’s
+
